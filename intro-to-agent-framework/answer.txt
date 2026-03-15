@@ -1,0 +1,63 @@
+Explain the different categories of Agentic AI frameworks and discuss how frameworks like LangChain, LangGraph, CrewAI, AutoGen, Google ADK, Vercel AI SDK, and N8N differ in their approach to building AI agents.
+
+Your answer should include:
+
+Why frameworks are necessary for building agentic systems
+A predefined architecture that outlines the structure, characteristics and capabilities of agentic AI
+Communication protocols that facilitate the interaction between AI agents and human users or other agents
+Task management systems to coordinate tasks
+Integration tools for function calling
+Monitoring tools to track agentic AI performance
+
+
+Key characteristics of each framework
+LangChain - equips developers with tools, APIs, memory and prompt into structured workflows - enabling Q&A bots, document handlers and autonomous agents.
+It has consistent and reusable prompt template to interact with LLMs
+Memory management maintains conversational context with the user.
+
+
+LangGraph - builds on LangChain through designing workflows as graphs where each node represents a process step with defined transitions.
+State management ensure context is maintained across the workflow by tracking information in each state and transition
+Enables human oversight through inspection and modification of states during agent execution
+
+CrewAI
+multi-agent role based framework where in multiple agents are assigned a role and complete a task through collaboration.
+It can help agents integrate with external services and data sources
+Practices delegation of tasks and hierarchical approach during agent collaboration
+Also, has a low-code no code option for non-technical users
+ 
+
+AutoGen
+developed by Microsoft, open source, facilitates multi-agent applications powered by LLMs
+helps develop multi agent application with human-in-loop capability to solve complex problems
+allows agents to switch between LLMs - open AI, azure or local models
+cross language capability between python and .NET - allowing integration into existing Microsoft or Azure infrastructure
+AutoGen studio - low-code no code option for non-technical users
+
+Google ADK (Agent development kit)
+open-source, model-agnostic framework to mirror agent development with software development.
+can be embedded into existing Google cloud infra
+
+Vercel AI SDK (SDK = software development kit)
+open source library to help developers build conversational chat and streaming UI in javascript and typescript. 
+Integrates well with front end development scripts like REACT/Vue/Next.JS
+
+
+N8N
+open-source workflow automation platform
+drag and drop - offers a low code no code feature to build workflows for non tech users
+integrates with 400+ applications seamlessly
+APIs are easily customizable
+automated tasks are based on triggers like webhooks, schedule, or external events
+
+
+How to select the right framework for a specific use case
+1. Use LangChain to build single-agent, linear agentic AI applications where the complexity is relatively less. 
+2. Use LangGraph to build complext multi-agent applications with branching paths, retries, and deterministic control.
+3. Use CrewAI to build collaborated, role-based multi-agent applications where tasks are completed through delegation and hierarchy among agents. Each agent can be assigned role viz researcher, database admin, proof reader, quality expert to collaborate and complete a task
+4. Use Autogen to build multi-agent applications to solve complex problems by seamlessly switching through multiple LLMs.
+5. Use Vercel SDK for front end development of chat or steaming UI applications in REACT/Vue/Next.JS 
+6. Use N8N to automate workflow pipelines through drag and drop features. Particularly useful if you're from a non technical background 
+7. Use Google SDK to embed Agentic AI development into your existing Google cloud infra
+
+
